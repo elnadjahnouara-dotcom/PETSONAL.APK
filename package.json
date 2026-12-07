@@ -1,0 +1,19 @@
+{
+  "name": "djelfa-hr-management",
+  "version": "1.0.0",
+  "description": "تسيير الموارد البشرية - مديرية مسح الأراضي والحفظ العقاري بالجلفة",
+  "main": "www/index.html",
+  "scripts": {
+    "cap:add:android": "cap add android",
+    "cap:sync": "cap sync android",
+    "cap:copy": "cap copy android",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
